@@ -271,7 +271,7 @@ const HomeScreen = forwardRef<HTMLDivElement>(function HomeScreen(_, ref) {
       >
         <div className="intro-copy">
           <p className="availability">
-            <span aria-hidden="true" /> OPEN TO DEVELOPER OPPORTUNITIES
+            <span aria-hidden="true" /> {profile.availability.toUpperCase()}
           </p>
           <p className="eyebrow">ONE CURIOUS MIND. TWO DIRECTIONS.</p>
           <h1 id="home-title" tabIndex={-1}>
@@ -306,7 +306,7 @@ const HomeScreen = forwardRef<HTMLDivElement>(function HomeScreen(_, ref) {
         ))}
       </div>
       <div className="home-note">
-        <span>BASED IN BANTEN, INDONESIA</span>
+        <span>BASED IN {profile.location.toUpperCase()}</span>
         <span>
           MADE WITH INTENTION, NOT JUST CODE <span aria-hidden="true">↗</span>
         </span>
@@ -450,7 +450,7 @@ function ExpertiseHero({ expertise }: { expertise: Expertise }) {
               <Portrait hero />
               <div className="hero-aside-caption">
                 <span>{profile.name}</span>
-                <span>BANTEN, INDONESIA</span>
+                <span>{profile.location.toUpperCase()}</span>
               </div>
             </>
           ) : (

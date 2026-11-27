@@ -30,6 +30,7 @@ import type { ActivityData } from "@/lib/activity";
 import { ActivityContent } from "./ActivityContent";
 import { CertificateArt, ProjectArt } from "./Decor";
 import { ImageLightbox } from "./ImageLightbox";
+import { SectionReveal } from "./SectionReveal";
 
 const categoryIcons: Record<string, LucideIcon> = {
   Frontend: LayoutTemplate,
@@ -264,10 +265,10 @@ export function PortfolioSections({
   const isWeb = expertise.id === "web-developer";
   return (
     <>
-      <section
+      <SectionReveal
         className="content-section page-shell"
         id="skills"
-        aria-labelledby="skills-title"
+        labelledBy="skills-title"
       >
         <SectionHeading
           number="01"
@@ -286,11 +287,11 @@ export function PortfolioSections({
             <SkillGroup key={group.category} group={group} index={index} />
           ))}
         </div>
-      </section>
-      <section
+      </SectionReveal>
+      <SectionReveal
         className="content-section page-shell"
         id="projects"
-        aria-labelledby="projects-title"
+        labelledBy="projects-title"
       >
         <SectionHeading
           number="02"
@@ -310,11 +311,11 @@ export function PortfolioSections({
             />
           ))}
         </div>
-      </section>
-      <section
+      </SectionReveal>
+      <SectionReveal
         className="content-section page-shell"
         id="experience"
-        aria-labelledby="experience-title"
+        labelledBy="experience-title"
       >
         <SectionHeading
           number="03"
@@ -324,7 +325,7 @@ export function PortfolioSections({
           description={
             isWeb
               ? "An Informatics Engineering education and hands-on technical support experience shape how I approach problems."
-              : "A developing specialization grounded in database systems, analysis, and research. Not a claim of professional data engineering experience."
+              : "A developing specialization grounded in database systems, analysis, and research."
           }
         />
         <h3 className="sr-only" id="experience-title">
@@ -377,11 +378,11 @@ export function PortfolioSections({
             ))}
           </div>
         )}
-      </section>
-      <section
+      </SectionReveal>
+      <SectionReveal
         className="content-section page-shell"
         id="activity"
-        aria-labelledby="activity-title"
+        labelledBy="activity-title"
       >
         <SectionHeading
           number="04"
@@ -392,11 +393,11 @@ export function PortfolioSections({
           Coding and learning activity
         </h3>
         <ActivityContent expertiseId={expertise.id} activity={activity} />
-      </section>
-      <section
+      </SectionReveal>
+      <SectionReveal
         className="content-section page-shell"
         id="certifications"
-        aria-labelledby="certifications-title"
+        labelledBy="certifications-title"
       >
         <SectionHeading
           number="05"
@@ -427,11 +428,11 @@ export function PortfolioSections({
             once course titles and completion evidence are provided.
           </p>
         )}
-      </section>
-      <section
+      </SectionReveal>
+      <SectionReveal
         className="contact-section"
         id="contact"
-        aria-labelledby="contact-title"
+        labelledBy="contact-title"
       >
         <div className="page-shell">
           <p className="section-index">06 / START A CONVERSATION</p>
@@ -443,9 +444,10 @@ export function PortfolioSections({
                 with a <em>hello.</em>
               </h2>
               <p className="contact-description">
-                Open to junior web development, full-stack development, and
-                software engineering internship opportunities. Let’s talk about
-                what we could build.
+                Based in {profile.location} and open to web development,
+                full-stack, and software engineering internships, including
+                placements through the MagangHub program. Available on-site in
+                Batam. Let’s talk about what we could build.
               </p>
             </div>
             <div className="contact-links">
@@ -467,7 +469,7 @@ export function PortfolioSections({
             </div>
           </div>
         </div>
-      </section>
+      </SectionReveal>
     </>
   );
 }

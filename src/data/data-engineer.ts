@@ -6,7 +6,7 @@ export const dataEngineer: Expertise = {
   eyebrow: "Developing specialization · Learning journey",
   headline: "Turning data into meaningful solutions.",
   description:
-    "Exploring data engineering, data analysis, database systems, and machine learning. This is a developing specialization and learning journey, not a claim of extensive professional data engineering experience.",
+    "Exploring data engineering, data analysis, database systems, and machine learning: a growing specialization built through hands-on projects and research.",
   shortDescription:
     "Learning to prepare, analyze, and model data through practical exploration.",
   tags: ["Python", "SQL", "Pandas", "PostgreSQL"],

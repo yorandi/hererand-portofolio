@@ -79,11 +79,11 @@ export const profile: {
 } = {
   name: "Ahmad Randi Fauzi",
   shortName: "Randi",
-  location: "Indonesia, Banten",
+  location: "Batam, Kepulauan Riau",
   email: "randifauzi12@gmail.com",
   github: "https://github.com/yorandi",
   linkedin: "https://www.linkedin.com/in/randifauzi",
-  availability: "Open to software Engineering/ Web Developer opportunities",
+  availability: "Open to internships in Batam · MagangHub",
   photo: "/images/profile.jpeg",
 };
 
@@ -94,11 +94,11 @@ export const experience: {
   description: string;
 }[] = [
   {
-    date: "25 Oktober 2021 - 26 Oktober 2022",
+    date: "Oct 2021 – Oct 2022",
     title: "Technician",
     organization: "CV. Pasir Malaka",
     description:
-      "Diagnosed and resolved issues affecting computers, printers, photocopiers, and projectors",
+      "Diagnosed and resolved hardware and software issues on computers, printers, photocopiers, and projectors for business clients, working directly with users to get their equipment back in service.",
   },
   {
     date: "Education",

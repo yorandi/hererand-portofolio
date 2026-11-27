@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | HERERAND",
   },
   description:
-    "Meet Randi Fauzi, an Informatics Engineering graduate exploring web development, practical software solutions, and data engineering.",
+    "Meet Randi Fauzi, a Batam-based Informatics Engineering graduate open to software engineering internships, exploring web development, practical software solutions, and data engineering.",
 };
 
 export default async function RootLayout({

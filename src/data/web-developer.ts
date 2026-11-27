@@ -200,7 +200,7 @@ export const webDeveloper: Expertise = {
         "CSS Grid",
         "Accessibility",
       ],
-      note: "Completed learning. Credential proof, completion date, and certificate image have not been supplied; not a verified credential.",
+      note: "Certificate image shown; public credential link to be added.",
     },
     {
       title: "GitHub Foundations — DataCamp course",
@@ -208,7 +208,7 @@ export const webDeveloper: Expertise = {
       image: "/images/github_foundation.jpg",
       verified: true,
       skills: ["Git", "GitHub"],
-      note: "Completed learning through DataCamp, not an official GitHub Foundations certification. Credential proof and completion date have not been supplied.",
+      note: "DataCamp course completion, not the official GitHub Foundations certification exam.",
     },
   ],
 };
