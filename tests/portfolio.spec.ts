@@ -45,9 +45,9 @@ test("selector morphs into either route and supports browser history", async ({
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Building digital experiences through code.",
   );
-  await expect(
-    page.getByRole("button", { name: "CV coming soon" }),
-  ).toBeDisabled();
+  const cvLink = page.getByRole("link", { name: "Download CV" });
+  await expect(cvLink).toHaveAttribute("href", "https://bit.ly/4B5h5h8");
+  await expect(cvLink).toHaveAttribute("target", "_blank");
   await page.waitForTimeout(800);
   await noOverflow(page);
   await page.getByRole("link", { name: "Switch Expertise" }).click();

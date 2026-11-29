@@ -85,6 +85,7 @@ export const profile: {
   linkedin: "https://www.linkedin.com/in/randifauzi",
   availability: "Open to internships in Batam · MagangHub",
   photo: "/images/profile.jpeg",
+  cv: "https://bit.ly/4B5h5h8",
 };
 
 export const experience: {

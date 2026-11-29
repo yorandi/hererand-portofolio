@@ -407,7 +407,13 @@ function ExpertiseHero({ expertise }: { expertise: Expertise }) {
               Explore projects <ArrowDownRight size={17} aria-hidden="true" />
             </a>
             {profile.cv ? (
-              <a className="button button-secondary" href={profile.cv} download>
+              <a
+                className="button button-secondary"
+                href={profile.cv}
+                {...(/^https?:\/\//.test(profile.cv)
+                  ? { target: "_blank", rel: "noreferrer" }
+                  : { download: true })}
+              >
                 Download CV <Download size={16} aria-hidden="true" />
               </a>
             ) : (
