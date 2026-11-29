@@ -46,6 +46,89 @@ export const webDeveloper: Expertise = {
   ],
   projects: [
     {
+      slug: "plantops",
+      name: "PlantOps — Industrial Maintenance Management System",
+      image: "/images/projects/plantops/dashboard.png",
+      description:
+        "A maintenance management system for industrial machines: automatic downtime tracking, work orders with a full status history, self-scheduling preventive maintenance and a live dashboard. Built with Batam's factories and shipyards in mind.",
+      stack: [
+        "Laravel 12",
+        "React",
+        "TypeScript",
+        "Inertia.js",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Pest",
+      ],
+      features: [
+        "Machine register with downtime recorded automatically on every status change",
+        "Work orders that move open → in progress → done, with who changed what and when",
+        "Preventive schedules that open work orders by themselves through an hourly scheduler",
+        "Dashboard with stopped machines, overdue work orders, downtime per machine and availability",
+        "Role-based access for admin, supervisor and technician using Laravel policies",
+        "English and Bahasa Indonesia, light and dark themes, and contextual help",
+        "Pest feature tests running on SQLite and PostgreSQL in GitHub Actions",
+      ],
+      status: "Completed · deployment in progress",
+      kind: "web",
+      github: "https://github.com/yorandi/plantops",
+      caseStudy: {
+        why: "When maintenance lives in spreadsheets, paper job cards or chat messages, it is hard to answer simple questions on the shop floor: which machines are down right now, who is fixing them, and is routine service overdue? I built PlantOps to put those answers in one place, with the industrial estates around Batam in mind: electronics plants, injection molding, CNC shops and shipyards.",
+        solution:
+          "A Laravel 12 application with an Inertia, React and TypeScript frontend. Every machine status change opens or closes a downtime record through model events, so availability is measured rather than guessed. Work order transitions are validated and stored as an audit trail. A scheduled Artisan command turns due preventive schedules into work orders; it is idempotent, skips missed cycles and never stacks a new job on an unfinished one. Laravel policies separate what admins, supervisors and technicians can do, and the feature tests run against both SQLite and PostgreSQL in CI.",
+        usage: [
+          "Sign in by role: an admin manages everything, a supervisor plans machines, work orders and preventive schedules, and a technician reports problems and updates the jobs assigned to them.",
+          "Report a breakdown: open a machine and choose Report problem, set the priority and assign a technician. Marking the machine Down starts its downtime clock.",
+          "Close the job: the technician moves the work order to In progress and then Done, adds work notes, and sets the machine back to Running in the same step, which closes the downtime record.",
+          "Plan preventive maintenance: add a task such as \"Replace air filter, every 30 days\". On the due date the scheduler opens a work order for the assigned technician and moves the schedule forward.",
+          "Monitor the plant: the dashboard shows machines stopped now, overdue work orders, downtime per machine over the last 30 days and preventive tasks due this week.",
+        ],
+        gallery: [
+          {
+            src: "/images/projects/plantops/dashboard.png",
+            alt: "PlantOps dashboard",
+            caption:
+              "The dashboard: machines running, availability, open and overdue work orders, and the machines stopped right now with the work order handling each one.",
+          },
+          {
+            src: "/images/projects/plantops/help-popover.png",
+            alt: "Downtime per machine chart with help popover",
+            caption:
+              "Downtime per machine over the last 30 days, split into unplanned (down) and planned (maintenance), with a help popover explaining the chart.",
+          },
+          {
+            src: "/images/projects/plantops/work-orders.png",
+            alt: "Work order list",
+            caption:
+              "Work orders sorted by status and priority, with filters for status, priority and machine, plus tabs for jobs assigned to me and overdue jobs.",
+          },
+          {
+            src: "/images/projects/plantops/work-order-detail.png",
+            alt: "Work order detail",
+            caption:
+              "A work order with its details, the status update panel and the status history that records every change.",
+          },
+          {
+            src: "/images/projects/plantops/machine-detail.png",
+            alt: "Machine detail",
+            caption:
+              "A machine page with its downtime and availability for the last 30 days, open work orders, preventive schedules and downtime log.",
+          },
+          {
+            src: "/images/projects/plantops/preventive.png",
+            alt: "Preventive maintenance schedules",
+            caption:
+              "Preventive schedules per machine with their interval, next due date and last generated work order.",
+          },
+          {
+            src: "/images/projects/plantops/landing.png",
+            alt: "PlantOps landing page",
+            caption: "The public landing page with demo accounts.",
+          },
+        ],
+      },
+    },
+    {
       slug: "job-application-tracker",
       name: "Job Application Tracker",
       image: "/images/projects/job-tracker/Dashboard.png",
@@ -170,19 +253,6 @@ export const webDeveloper: Expertise = {
           },
         ],
       },
-    },
-    {
-      slug: "plantops",
-      name: "PlantOps — Industrial Maintenance Management System",
-      description:
-        "A planned portfolio project for industrial machine management and maintenance work orders. In development; the listed capabilities are intended scope, not completed features.",
-      stack: ["Next.js", "NestJS", "Prisma", "PostgreSQL"],
-      features: [
-        "Planned: industrial machine management",
-        "Planned: maintenance work order management",
-      ],
-      status: "In Development",
-      kind: "planned",
     },
   ],
   certificates: [

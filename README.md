@@ -56,7 +56,7 @@ Existing photo, email, GitHub, LinkedIn, work history, and the tracker demo URL 
 4. Add optional public `demo` URLs when available. Only the supplied tracker demo is linked; it has not been independently authenticated as a current deployment.
 5. Supply certificate images, credential URLs, and completion dates. Mark a certificate `verified: true` only after checking its evidence; it appears in the credential gallery only when a credential link is also present. Known completed courses remain in a separate learning list while evidence is pending. The DataCamp GitHub Foundations course is not presented as official GitHub certification.
 6. Add data-related course records when titles and evidence are available. No data certifications have been invented.
-7. Update PlantOps and the future ETL project only as implementation progresses. Planned scope is explicitly distinguished from completed features. Palm-vein work remains labelled research, with no production security or performance claims.
+7. PlantOps is implemented (repository linked, screenshots under `public/images/projects/plantops/`); add its `demo` URL once the Heroku deployment is live. Update the future ETL project only as implementation progresses; planned scope stays distinguished from completed features. Palm-vein work remains labelled research, with no production security or performance claims.
 
 ## Cloudflare Pages deployment
 
